@@ -1,0 +1,8 @@
+.bisn-screen .bisn-wanted { max-width: 760px; margin-bottom: 1.5em; }
+.bisn-screen mark.instock { color: #2e7d32; background: none; font-weight: 600; }
+.bisn-screen mark.outofstock { color: #c62828; background: none; font-weight: 600; }
+.bisn-screen .bisn-status { background: #f0f0f1; padding: 2px 8px; border-radius: 3px; }
+.bisn-screen .bisn-status--waiting { background: #fff3cd; }
+.bisn-screen .bisn-status--sent { background: #d7f0db; }
+.bisn-screen .bisn-pro-note { background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #7f54b3; padding: 0.25em 1.5em 0.5em; margin-top: 1.5em; max-width: 760px; }
+.bisn-screen .bisn-pro-note ul { list-style: disc; margin-left: 1.5em; }
